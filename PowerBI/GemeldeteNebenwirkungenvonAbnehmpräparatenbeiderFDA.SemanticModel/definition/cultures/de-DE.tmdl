@@ -1,0 +1,2820 @@
+cultureInfo de-DE
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "berichte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichte": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "berichte.datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "berichte.datum.datumshierarchie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datumshierarchie": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.datum.jahr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Jahr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum jahr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.datum.quartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Quartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quartal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum quartal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.datum.monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Monat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monat": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum monat": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.datum.tag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Tag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "datum device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "datum label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum ticket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum tab": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum docket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum chip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.schwerwiegend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "schwerwiegend"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "schwerwiegend": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.geschlecht": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "geschlecht"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "geschlecht": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.alter_jahre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "alter_jahre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "alter jahre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "alter_jahre": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.meldende": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "meldende"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "meldende": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.land": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "land"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "land": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "terrestrial": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "land-living": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "land-dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "acreage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "estate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "parcel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "spread": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "lot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.berichtsart": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "berichtsart"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichtsart": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.firmennummer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "firmennummer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "firmennummer": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medikamente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.medikament": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "medikament"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medikament": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.wirkstoff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "wirkstoff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wirkstoff": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.rolle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "rolle"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rolle": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anwendung": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "anwendung"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anwendung": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.berichte_semaglutid_verdächtig": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Berichte_semaglutid_verdächtig"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichte semaglutid verdächtig": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Berichte_semaglutid_verdächtig": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.berichte_tirzepatid_verdächtig": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Berichte_tirzepatid_verdächtig"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichte tirzepatid verdächtig": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Berichte_tirzepatid_verdächtig": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.berichte_semaglutid_alle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Berichte_semaglutid_alle"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichte semaglutid alle": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Berichte_semaglutid_alle": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Semaglutide: alle Meldungen": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Meldungen Semaglutide": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.berichte_tirzepatid_alle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Berichte_tirzepatid_alle"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichte tirzepatid alle": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Berichte_tirzepatid_alle": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Tirzepatide: alle Meldungen": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Meldungen Tirzepatide": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nebenwirkungen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nebenwirkungen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nebenwirkungen": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "nebenwirkungen.id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nebenwirkungen",
+			          "ConceptualProperty": "id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "nebenwirkungen.nebenwirkung": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nebenwirkungen",
+			          "ConceptualProperty": "nebenwirkung"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nebenwirkung": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "berichte pro tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "berichte_pro_tag": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.anzahl_berichte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "ConceptualProperty": "anzahl_berichte"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anzahl berichte": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "anzahl_berichte": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.wirkstoff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "ConceptualProperty": "wirkstoff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wirkstoff": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.datum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "ConceptualProperty": "datum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "berichte_pro_tag.datum.datumshierarchie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datumshierarchie": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.datum.jahr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Jahr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum jahr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.datum.quartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Quartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quartal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum quartal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.datum.monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Monat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monat": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum monat": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag.datum.tag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte_pro_tag",
+			          "VariationSource": "datum",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Tag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "datum identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "datum device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "datum label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum ticket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum tab": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum docket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum chip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "datum mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_semaglutid_verdächtig": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil_semaglutid_verdächtig"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil semaglutid verdächtig": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Anteil_semaglutid_verdächtig": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Davon als Auslöser verdächtigt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_tirzepatid_verdächtig": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil_tirzepatid_verdächtig"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil tirzepatid verdächtig": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Anteil_tirzepatid_verdächtig": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Davon als Auslöser verdächtigt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "berichte_pro_tag_datum_quartal_has_berichte_pro_tag_datum_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.quartal": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.quartal"
+			          }
+			        },
+			        "berichte_pro_tag.datum.monat": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_have_monats"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_have_quartals"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_are_in_quartals1"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_jahr_has_berichte_pro_tag_datum_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.jahr": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.jahr"
+			          }
+			        },
+			        "berichte_pro_tag.datum.quartal": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.jahr"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jahrs_have_quartals"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_have_jahrs"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_are_in_jahrs1"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_datumshierarchie_has_berichte_pro_tag_datum_tag": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte_pro_tag.datum.tag": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.tag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.tag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_tags"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_datumshierarchie_has_berichte_pro_tag_datum_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte_pro_tag.datum.monat": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_monats"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_datumshierarchie_has_berichte_pro_tag_datum_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte_pro_tag.datum.quartal": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_quartals"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_datumshierarchie_has_berichte_pro_tag_datum_jahr": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte_pro_tag.datum.jahr": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.jahr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_jahrs"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_has_datumshierarchie": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum"
+			          }
+			        },
+			        "berichte_pro_tag.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.datumshierarchie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.datumshierarchie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_have_datumshierarchies"
+			        }
+			      ]
+			    },
+			    "berichte_datum_monat_has_berichte_datum_tag": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.monat": {
+			          "Target": {
+			            "Entity": "berichte.datum.monat"
+			          }
+			        },
+			        "berichte.datum.tag": {
+			          "Target": {
+			            "Entity": "berichte.datum.tag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.monat"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.tag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_have_tags"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.tag"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tags_have_monats"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "berichte.datum.tag"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "berichte.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tags_are_in_monats"
+			        }
+			      ]
+			    },
+			    "berichte_datum_quartal_has_berichte_datum_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.quartal": {
+			          "Target": {
+			            "Entity": "berichte.datum.quartal"
+			          }
+			        },
+			        "berichte.datum.monat": {
+			          "Target": {
+			            "Entity": "berichte.datum.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.quartal"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_have_monats1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.monat"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_have_quartals1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "berichte.datum.monat"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "berichte.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_are_in_quartals"
+			        }
+			      ]
+			    },
+			    "berichte_datum_jahr_has_berichte_datum_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.jahr": {
+			          "Target": {
+			            "Entity": "berichte.datum.jahr"
+			          }
+			        },
+			        "berichte.datum.quartal": {
+			          "Target": {
+			            "Entity": "berichte.datum.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.jahr"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jahrs_have_quartals1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.quartal"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_have_jahrs1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "berichte.datum.quartal"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "berichte.datum.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_are_in_jahrs"
+			        }
+			      ]
+			    },
+			    "berichte_datum_datumshierarchie_has_berichte_datum_tag": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte.datum.tag": {
+			          "Target": {
+			            "Entity": "berichte.datum.tag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.tag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_tags1"
+			        }
+			      ]
+			    },
+			    "berichte_datum_datumshierarchie_has_berichte_datum_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte.datum.monat": {
+			          "Target": {
+			            "Entity": "berichte.datum.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_monats1"
+			        }
+			      ]
+			    },
+			    "berichte_datum_datumshierarchie_has_berichte_datum_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte.datum.quartal": {
+			          "Target": {
+			            "Entity": "berichte.datum.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_quartals1"
+			        }
+			      ]
+			    },
+			    "berichte_datum_datumshierarchie_has_berichte_datum_jahr": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte.datum.datumshierarchie"
+			          }
+			        },
+			        "berichte.datum.jahr": {
+			          "Target": {
+			            "Entity": "berichte.datum.jahr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_jahrs1"
+			        }
+			      ]
+			    },
+			    "berichte_datum_has_datumshierarchie": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte.datum": {
+			          "Target": {
+			            "Entity": "berichte.datum"
+			          }
+			        },
+			        "berichte.datum.datumshierarchie": {
+			          "Target": {
+			            "Entity": "berichte.datum.datumshierarchie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte.datum"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum.datumshierarchie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_have_datumshierarchies1"
+			        }
+			      ]
+			    },
+			    "nebenwirkungen_has_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "nebenwirkungen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "nebenwirkungen": {
+			          "Target": {
+			            "Entity": "nebenwirkungen"
+			          }
+			        },
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "nebenwirkungen"
+			            },
+			            "Object": {
+			              "Role": "berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nebenwirkungens_have_berichtes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "nebenwirkungen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_nebenwirkungens"
+			        }
+			      ]
+			    },
+			    "medikamente_has_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_berichtes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "medikamente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_medikamentes"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_tirzepatid_verdächtig": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_tirzepatid_verdächtig": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_tirzepatid_verdächtig"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_tirzepatid_verdächtig"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_tirzepatid_verdächtig"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_semaglutid_verdächtig": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_semaglutid_verdächtig": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_semaglutid_verdächtig"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_semaglutid_verdächtig"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_semaglutid_verdächtig"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_has_datum": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag"
+			          }
+			        },
+			        "berichte_pro_tag.datum": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichte_pro_tag_have_data"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_has_wirkstoff": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag"
+			          }
+			        },
+			        "berichte_pro_tag.wirkstoff": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.wirkstoff"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.wirkstoff"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichte_pro_tag_have_wirkstoffs"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_has_anzahl_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag"
+			          }
+			        },
+			        "berichte_pro_tag.anzahl_berichte": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.anzahl_berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.anzahl_berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichte_pro_tag_have_anzahl_berichtes"
+			        }
+			      ]
+			    },
+			    "nebenwirkungen_has_nebenwirkung": {
+			      "Binding": {
+			        "ConceptualEntity": "nebenwirkungen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "nebenwirkungen": {
+			          "Target": {
+			            "Entity": "nebenwirkungen"
+			          }
+			        },
+			        "nebenwirkungen.nebenwirkung": {
+			          "Target": {
+			            "Entity": "nebenwirkungen.nebenwirkung"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "nebenwirkungen"
+			            },
+			            "Object": {
+			              "Role": "nebenwirkungen.nebenwirkung"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nebenwirkungens_have_nebenwirkungs"
+			        }
+			      ]
+			    },
+			    "medikamente_has_berichte_tirzepatid_alle": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.berichte_tirzepatid_alle": {
+			          "Target": {
+			            "Entity": "medikamente.berichte_tirzepatid_alle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.berichte_tirzepatid_alle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_berichte_tirzepatid_alle"
+			        }
+			      ]
+			    },
+			    "medikamente_has_berichte_semaglutid_alle": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.berichte_semaglutid_alle": {
+			          "Target": {
+			            "Entity": "medikamente.berichte_semaglutid_alle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.berichte_semaglutid_alle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_berichte_semaglutid_alle"
+			        }
+			      ]
+			    },
+			    "medikamente_has_berichte_tirzepatid_verdächtig": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.berichte_tirzepatid_verdächtig": {
+			          "Target": {
+			            "Entity": "medikamente.berichte_tirzepatid_verdächtig"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.berichte_tirzepatid_verdächtig"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_berichte_tirzepatid_verdächtig"
+			        }
+			      ]
+			    },
+			    "medikamente_has_berichte_semaglutid_verdächtig": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.berichte_semaglutid_verdächtig": {
+			          "Target": {
+			            "Entity": "medikamente.berichte_semaglutid_verdächtig"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.berichte_semaglutid_verdächtig"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_berichte_semaglutid_verdächtig"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anwendung": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anwendung": {
+			          "Target": {
+			            "Entity": "medikamente.anwendung"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anwendung"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anwendungs"
+			        }
+			      ]
+			    },
+			    "medikamente_has_rolle": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.rolle": {
+			          "Target": {
+			            "Entity": "medikamente.rolle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.rolle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_rolles"
+			        }
+			      ]
+			    },
+			    "medikamente_has_wirkstoff": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.wirkstoff": {
+			          "Target": {
+			            "Entity": "medikamente.wirkstoff"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.wirkstoff"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_wirkstoffs"
+			        }
+			      ]
+			    },
+			    "medikamente_has_medikament": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.medikament": {
+			          "Target": {
+			            "Entity": "medikamente.medikament"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.medikament"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_medikaments"
+			        }
+			      ]
+			    },
+			    "berichte_has_firmennummer": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.firmennummer": {
+			          "Target": {
+			            "Entity": "berichte.firmennummer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.firmennummer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_firmennummers"
+			        }
+			      ]
+			    },
+			    "berichte_has_berichtsart": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.berichtsart": {
+			          "Target": {
+			            "Entity": "berichte.berichtsart"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.berichtsart"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_berichtsarts"
+			        }
+			      ]
+			    },
+			    "berichte_has_land": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.land": {
+			          "Target": {
+			            "Entity": "berichte.land"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.land"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_lands"
+			        }
+			      ]
+			    },
+			    "berichte_has_meldende": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.meldende": {
+			          "Target": {
+			            "Entity": "berichte.meldende"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.meldende"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_meldendes"
+			        }
+			      ]
+			    },
+			    "berichte_has_alter_jahre": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.alter_jahre": {
+			          "Target": {
+			            "Entity": "berichte.alter_jahre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.alter_jahre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_alter_jahre"
+			        }
+			      ]
+			    },
+			    "berichte_has_geschlecht": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.geschlecht": {
+			          "Target": {
+			            "Entity": "berichte.geschlecht"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.geschlecht"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_geschlechts"
+			        }
+			      ]
+			    },
+			    "berichte_has_schwerwiegend": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.schwerwiegend": {
+			          "Target": {
+			            "Entity": "berichte.schwerwiegend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.schwerwiegend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_schwerwiegends"
+			        }
+			      ]
+			    },
+			    "berichte_has_datum": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.datum": {
+			          "Target": {
+			            "Entity": "berichte.datum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.datum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_data"
+			        }
+			      ]
+			    },
+			    "berichte_has_id": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.id": {
+			          "Target": {
+			            "Entity": "berichte.id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_ids"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Name": {
+			              "Role": "berichte.id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ids_are_names_IDs_of_berichtes"
+			        }
+			      ]
+			    },
+			    "berichte_pro_tag_datum_monat_has_berichte_pro_tag_datum_tag": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte_pro_tag"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte_pro_tag.datum.monat": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.monat"
+			          }
+			        },
+			        "berichte_pro_tag.datum.tag": {
+			          "Target": {
+			            "Entity": "berichte_pro_tag.datum.tag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.tag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_have_tags1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.tag"
+			            },
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tags_have_monats1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "berichte_pro_tag.datum.tag"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "berichte_pro_tag.datum.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tags_are_in_monats1"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

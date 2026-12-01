@@ -1,0 +1,52 @@
+table berichte_pro_tag
+	lineageTag: 2f0c4ca7-db63-46ef-9eb4-5a883d6fd527
+
+	column anzahl_berichte
+		dataType: int64
+		formatString: 0
+		lineageTag: 07d00a72-544f-4f09-b528-e0f4bd60ef90
+		summarizeBy: sum
+		sourceColumn: anzahl_berichte
+
+		annotation SummarizationSetBy = Automatic
+
+	column wirkstoff
+		dataType: string
+		lineageTag: 56f68593-8729-4037-aea5-630d0d34482a
+		summarizeBy: none
+		sourceColumn: wirkstoff
+
+		annotation SummarizationSetBy = Automatic
+
+	column datum
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0c7230f6-fa9d-4d2a-9a23-c071068967a6
+		summarizeBy: none
+		sourceColumn: datum
+
+		variation Variation
+			isDefault
+			relationship: a9253c6c-e9a8-40a9-82d5-c45bda733f56
+			defaultHierarchy: LocalDateTable_02715ebf-6e1c-453a-ab54-07a4db7643de.Datumshierarchie
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition berichte_pro_tag = m
+		mode: import
+		source =
+				let
+				    Quelle = Csv.Document(File.Contents("C:\Users\steph\Documents\Stackfuel\Portfolioprojekt\data\processed\berichte_pro_tag_bereinigt.csv"),[Delimiter=",", Columns=3, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Höher gestufte Header" = Table.PromoteHeaders(Quelle, [PromoteAllScalars=true]),
+				    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"anzahl_berichte", Int64.Type}, {"wirkstoff", type text}, {"datum", type date}})
+				in
+				    #"Geänderter Typ"
+
+	changedProperty = Name
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

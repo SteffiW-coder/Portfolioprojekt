@@ -1,0 +1,18 @@
+relationship 53c3bad9-a2fe-4614-b6a2-df9e1477af8f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: berichte.datum
+	toColumn: LocalDateTable_178673e0-36c8-4ce1-a430-a76772597af4.Date
+
+relationship a9253c6c-e9a8-40a9-82d5-c45bda733f56
+	joinOnDateBehavior: datePartOnly
+	fromColumn: berichte_pro_tag.datum
+	toColumn: LocalDateTable_02715ebf-6e1c-453a-ab54-07a4db7643de.Date
+
+relationship b664cef9-19f7-2269-6dcf-f29d5b6d0b25
+	fromColumn: medikamente.id
+	toColumn: berichte.id
+
+relationship 728ade73-7da0-5316-ed60-f507aed7de81
+	fromColumn: nebenwirkungen.id
+	toColumn: berichte.id
+

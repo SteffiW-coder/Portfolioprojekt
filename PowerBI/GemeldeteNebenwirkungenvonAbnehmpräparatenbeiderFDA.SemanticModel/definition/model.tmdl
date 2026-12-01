@@ -1,0 +1,25 @@
+model Model
+	culture: de-DE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: de-DE
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["berichte","medikamente","nebenwirkungen","berichte_pro_tag"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table berichte
+ref table DateTableTemplate_d561f95d-fd71-457d-a76b-4f9f3b6053fe
+ref table LocalDateTable_178673e0-36c8-4ce1-a430-a76772597af4
+ref table medikamente
+ref table nebenwirkungen
+ref table berichte_pro_tag
+ref table LocalDateTable_02715ebf-6e1c-453a-ab54-07a4db7643de
+
+ref cultureInfo de-DE
+

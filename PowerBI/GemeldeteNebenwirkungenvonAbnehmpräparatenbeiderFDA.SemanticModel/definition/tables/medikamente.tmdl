@@ -1,0 +1,106 @@
+table medikamente
+	lineageTag: 7062255d-7050-4f2a-b95e-5159cce6ec58
+
+	measure Berichte_semaglutid_verdächtig =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(medikamente[id]),
+			    medikamente[wirkstoff] = "SEMAGLUTIDE",
+			    medikamente[rolle] = "verdächtig"
+			    )
+		formatString: 0
+		lineageTag: aa8dd438-868c-4184-bdaa-ecc6bfe476f5
+
+	measure Berichte_tirzepatid_verdächtig =
+			CALCULATE(
+			    DISTINCTCOUNT(medikamente[id]),
+			     medikamente[wirkstoff] = "TIRZEPATIDE",
+			     medikamente[rolle] = "verdächtig"
+			)
+		formatString: 0
+		lineageTag: 754608aa-4650-45d3-86b5-1188f442282f
+
+	measure Berichte_semaglutid_alle =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(medikamente[id]),
+			    medikamente[wirkstoff] = "SEMAGLUTIDE")
+		formatString: 0
+		lineageTag: 498a6a17-ad44-4064-b110-8ba115823e26
+
+	measure Berichte_tirzepatid_alle =
+			CALCULATE(
+			    DISTINCTCOUNT(medikamente[id]),
+			     medikamente[wirkstoff] = "TIRZEPATIDE")
+		formatString: 0
+		lineageTag: ca313853-5067-4644-9d0d-e43fc89ac28e
+
+	measure Anteil_semaglutid_verdächtig =
+			
+			DIVIDE([Berichte_semaglutid_verdächtig], [Berichte_semaglutid_alle])
+		lineageTag: bbf815e6-3d83-4b40-827b-d687f2d67678
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Anteil_tirzepatid_verdächtig =
+			
+			DIVIDE([Berichte_tirzepatid_verdächtig], [Berichte_tirzepatid_alle])
+		lineageTag: 96bdb966-a4fb-4741-8db5-31664628fd62
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column id
+		dataType: string
+		lineageTag: 08b42cb8-9cb9-473a-a677-65adec2c53d3
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column medikament
+		dataType: string
+		lineageTag: ff65cab6-fb98-422b-99c1-c58f6ec73f1e
+		summarizeBy: none
+		sourceColumn: medikament
+
+		annotation SummarizationSetBy = Automatic
+
+	column wirkstoff
+		dataType: string
+		lineageTag: 95563873-4a93-47ab-8454-42e79092c5fc
+		summarizeBy: none
+		sourceColumn: wirkstoff
+
+		annotation SummarizationSetBy = Automatic
+
+	column rolle
+		dataType: string
+		lineageTag: 4a14b38c-bc50-4cca-9c47-bbdce2229a98
+		summarizeBy: none
+		sourceColumn: rolle
+
+		annotation SummarizationSetBy = Automatic
+
+	column anwendung
+		dataType: string
+		lineageTag: a20fb3c3-e652-4e87-beae-a34ff995c55f
+		summarizeBy: none
+		sourceColumn: anwendung
+
+		annotation SummarizationSetBy = Automatic
+
+	partition medikamente = m
+		mode: import
+		source =
+				let
+				    Quelle = Csv.Document(File.Contents("C:\Users\steph\Documents\Stackfuel\Portfolioprojekt\data\processed\medikamente_bereinigt.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Höher gestufte Header" = Table.PromoteHeaders(Quelle, [PromoteAllScalars=true]),
+				    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"id", Int64.Type}, {"medikament", type text}, {"wirkstoff", type text}, {"rolle", type text}, {"anwendung", type text}}),
+				    #"Geänderter Typ1" = Table.TransformColumnTypes(#"Geänderter Typ",{{"id", type text}})
+				in
+				    #"Geänderter Typ1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

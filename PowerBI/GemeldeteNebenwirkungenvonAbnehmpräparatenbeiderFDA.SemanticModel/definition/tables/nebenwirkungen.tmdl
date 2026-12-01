@@ -1,0 +1,34 @@
+table nebenwirkungen
+	lineageTag: 26d58cd4-b76f-440f-9b22-5170e1327dfd
+
+	column id
+		dataType: string
+		lineageTag: ed2b951b-8a58-413a-a8a5-9d973967d728
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nebenwirkung
+		dataType: string
+		lineageTag: e6332767-66b9-4776-9805-f9a9563b4049
+		summarizeBy: none
+		sourceColumn: nebenwirkung
+
+		annotation SummarizationSetBy = Automatic
+
+	partition nebenwirkungen = m
+		mode: import
+		source =
+				let
+				    Quelle = Csv.Document(File.Contents("C:\Users\steph\Documents\Stackfuel\Portfolioprojekt\data\processed\nebenwirkungen_bereinigt.csv"),[Delimiter=",", Columns=2, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Höher gestufte Header" = Table.PromoteHeaders(Quelle, [PromoteAllScalars=true]),
+				    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"id", Int64.Type}, {"nebenwirkung", type text}}),
+				    #"Geänderter Typ1" = Table.TransformColumnTypes(#"Geänderter Typ",{{"id", type text}})
+				in
+				    #"Geänderter Typ1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

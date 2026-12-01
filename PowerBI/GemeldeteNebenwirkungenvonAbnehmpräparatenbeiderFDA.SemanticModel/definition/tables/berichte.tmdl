@@ -1,0 +1,99 @@
+table berichte
+	lineageTag: 0fddf4a6-cf03-49c9-b84b-84faed3359ce
+
+	column id
+		dataType: string
+		lineageTag: 5f660f38-abc1-4e8b-bbbe-ae0a4b3d5a25
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column datum
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 77b8f1e3-1f1f-4e53-bab4-b63dc2303042
+		summarizeBy: none
+		sourceColumn: datum
+
+		variation Variation
+			isDefault
+			relationship: 53c3bad9-a2fe-4614-b6a2-df9e1477af8f
+			defaultHierarchy: LocalDateTable_178673e0-36c8-4ce1-a430-a76772597af4.Datumshierarchie
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column schwerwiegend
+		dataType: string
+		lineageTag: c1b4b652-d952-45a0-b21d-ce3bd0795934
+		summarizeBy: none
+		sourceColumn: schwerwiegend
+
+		annotation SummarizationSetBy = Automatic
+
+	column geschlecht
+		dataType: string
+		lineageTag: 8e4ffd2e-cba3-43a7-a77d-d1b21a8ac71e
+		summarizeBy: none
+		sourceColumn: geschlecht
+
+		annotation SummarizationSetBy = Automatic
+
+	column alter_jahre
+		dataType: int64
+		formatString: 0
+		lineageTag: d6db68c5-e53a-49ab-986d-1f0fdd4b331a
+		summarizeBy: sum
+		sourceColumn: alter_jahre
+
+		annotation SummarizationSetBy = User
+
+	column meldende
+		dataType: string
+		lineageTag: e46bf34d-dcef-476e-97e6-ccf500842188
+		summarizeBy: none
+		sourceColumn: meldende
+
+		annotation SummarizationSetBy = Automatic
+
+	column land
+		dataType: string
+		lineageTag: 377b4680-8a97-4783-a033-2c0713d6fa82
+		summarizeBy: none
+		sourceColumn: land
+
+		annotation SummarizationSetBy = Automatic
+
+	column berichtsart
+		dataType: string
+		lineageTag: a8472c91-0659-47ad-a737-7a8758274c2b
+		summarizeBy: none
+		sourceColumn: berichtsart
+
+		annotation SummarizationSetBy = Automatic
+
+	column firmennummer
+		dataType: string
+		lineageTag: ae523b28-f7a4-4a66-a104-f9a34c0e29bb
+		summarizeBy: none
+		sourceColumn: firmennummer
+
+		annotation SummarizationSetBy = Automatic
+
+	partition berichte = m
+		mode: import
+		source =
+				let
+				    Quelle = Csv.Document(File.Contents("C:\Users\steph\Documents\Stackfuel\Portfolioprojekt\data\processed\berichte_bereinigt.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Höher gestufte Header" = Table.PromoteHeaders(Quelle, [PromoteAllScalars=true]),
+				    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"id", Int64.Type}, {"datum", type date}, {"schwerwiegend", type text}, {"geschlecht", type text}, {"alter_jahre", Int64.Type}, {"meldende", type text}, {"land", type text}, {"berichtsart", type text}, {"firmennummer", type text}}),
+				    #"Geänderter Typ1" = Table.TransformColumnTypes(#"Geänderter Typ",{{"id", type text}})
+				in
+				    #"Geänderter Typ1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

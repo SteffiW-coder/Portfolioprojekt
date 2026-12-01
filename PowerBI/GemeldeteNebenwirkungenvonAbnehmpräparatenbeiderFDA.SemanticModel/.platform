@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "GemeldeteNebenwirkungenvonAbnehmpräparatenbeiderFDA"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f6c5b339-804c-41de-b491-de3e4e91cc77"
+  }
+}
