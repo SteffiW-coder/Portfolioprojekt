@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "098d938fba0edafb1fdd",
   "position": {
-    "x": 12.521739130434781,
-    "y": 262.95652173913044,
+    "x": 0,
+    "y": 331.1854103343465,
     "z": 8,
     "height": 566.60869565217388,
     "width": 1566.2608695652173,
@@ -39,7 +39,7 @@
               },
               "queryRef": "berichte.datum.Variation.Datumshierarchie.Jahr",
               "nativeQueryRef": "datum Jahr",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -65,7 +65,7 @@
               },
               "queryRef": "berichte.datum.Variation.Datumshierarchie.Quartal",
               "nativeQueryRef": "datum Quartal",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -91,7 +91,7 @@
               },
               "queryRef": "berichte.datum.Variation.Datumshierarchie.Monat",
               "nativeQueryRef": "datum Monat",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -117,7 +117,7 @@
               },
               "queryRef": "berichte.datum.Variation.Datumshierarchie.Tag",
               "nativeQueryRef": "datum Tag",
-              "active": true
+              "active": false
             }
           ]
         },

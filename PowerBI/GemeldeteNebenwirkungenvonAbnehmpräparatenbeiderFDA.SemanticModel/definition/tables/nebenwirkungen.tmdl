@@ -1,6 +1,15 @@
 table nebenwirkungen
 	lineageTag: 26d58cd4-b76f-440f-9b22-5170e1327dfd
 
+	measure 'Anteil Nebenwirkung an Berichte' =
+			
+			DIVIDE(
+			    DISTINCTCOUNT(nebenwirkungen[id]),
+			    DISTINCTCOUNT(berichte[id])
+			)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 9d730ab5-6d9d-4b94-b55e-8737e62d7a5b
+
 	column id
 		dataType: string
 		lineageTag: ed2b951b-8a58-413a-a8a5-9d973967d728

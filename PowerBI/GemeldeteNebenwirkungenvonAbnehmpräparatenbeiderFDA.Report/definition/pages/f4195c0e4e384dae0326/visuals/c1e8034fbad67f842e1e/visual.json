@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c1e8034fbad67f842e1e",
+  "position": {
+    "x": 372.03647416413372,
+    "y": 189.66565349544072,
+    "z": 0,
+    "height": 281.580547112462,
+    "width": 262.61398176291794,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "berichte"
+                    }
+                  },
+                  "Property": "Wirkstoff"
+                }
+              },
+              "queryRef": "berichte.Wirkstoff",
+              "nativeQueryRef": "Wirkstoff"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "berichte"
+                        }
+                      },
+                      "Property": "id"
+                    }
+                  },
+                  "Function": 2
+                }
+              },
+              "queryRef": "berichte.id",
+              "nativeQueryRef": "Anzahl von id"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "berichte"
+                  }
+                },
+                "Property": "Wirkstoff"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e40f03bdb849ec5a4639",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "berichte"
+              }
+            },
+            "Property": "Wirkstoff"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fed51c0f66ebb690b42f",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "berichte"
+                  }
+                },
+                "Property": "id"
+              }
+            },
+            "Function": 2
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

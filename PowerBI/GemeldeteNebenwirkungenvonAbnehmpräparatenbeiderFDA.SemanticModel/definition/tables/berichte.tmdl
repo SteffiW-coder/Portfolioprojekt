@@ -82,6 +82,44 @@ table berichte
 
 		annotation SummarizationSetBy = Automatic
 
+	column Wirkstoff =
+			
+			VAR sema =
+			    CALCULATE(
+			        COUNTROWS(medikamente),
+			        medikamente[wirkstoff] = "SEMAGLUTIDE",
+			        medikamente[rolle] = "verdächtig"
+			    ) > 0
+			VAR tirz =
+			    CALCULATE(
+			        COUNTROWS(medikamente),
+			        medikamente[wirkstoff] = "TIRZEPATIDE",
+			        medikamente[rolle] = "verdächtig"
+			    ) > 0
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        sema && tirz, "beide",
+			        sema, "Semaglutid",
+			        tirz, "Tirzepatid",
+			        "sonstiges"
+			    )
+		lineageTag: b6a097bd-1d32-418f-b59c-96bf1b47a450
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sammelberichterstattung = ```
+			
+			    berichte[datum] IN { DATE(2025,7,15), DATE(2025,7,16), DATE(2025,7,18) }
+			    && CONTAINSSTRING(berichte[firmennummer], "NOVOPROD")
+			```
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 5af4d2b1-e580-4fbd-926a-69d8985772b2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition berichte = m
 		mode: import
 		source =
