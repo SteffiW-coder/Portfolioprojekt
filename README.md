@@ -2,7 +2,7 @@
 
 Das Dashboard zeigt, wie viele Nebenwirkungsmeldungen von 2013 bis September 2026 bei der US-Arzneimittelbehörde FDA zu den Wirkstoffen Semaglutid (Ozempic, Wegovy, Rybelsus) und Tirzepatid (Mounjaro, Zepbound) eingegangen sind.
 
-![Dashboard-Übersicht](images/dashboard_uebersicht_version2.png)
+![Dashboard-Übersicht](images/dashboard_uebersicht_version2.PNG)
 
 ## Fragestellung / Ziel
 
