@@ -49,6 +49,102 @@ table medikamente
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	measure 'Anteil Semaglutid schwerwiegend' =
+			
+			VAR alle =
+			    CALCULATE(
+			        DISTINCTCOUNT(medikamente[id]),          // Anzahl Berichte (nicht Zeilen)
+			        medikamente[wirkstoff] = "SEMAGLUTIDE"   // in denen Semaglutid vorkommt
+			    )
+			VAR schwerwiegend =
+			    CALCULATE(
+			        DISTINCTCOUNT(medikamente[id]),
+			        medikamente[wirkstoff] = "SEMAGLUTIDE",
+			        berichte[schwerwiegend] = "ja"           // nur schwerwiegende Berichte
+			    )
+			RETURN
+			    DIVIDE(schwerwiegend, alle)                  // Anteil, sicher gegen Division durch 0
+			// Anteil schwerwiegender Berichte an allen Berichten, in denen Semaglutid als Wirkstoff vorkommt
+			// (egal ob als Auslöser verdächtigt oder als Begleitmedikament)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 1d7f31dc-0132-4ffe-a61c-3dcdabf3e350
+
+	measure 'Anteil Tirzepatid schwerwiegend' =
+			
+			VAR alle =
+			    CALCULATE(
+			        DISTINCTCOUNT(medikamente[id]),
+			        medikamente[wirkstoff] = "TIRZEPATIDE"
+			    )
+			VAR schwerwiegend =
+			    CALCULATE(
+			        DISTINCTCOUNT(medikamente[id]),
+			        medikamente[wirkstoff] = "TIRZEPATIDE",
+			        berichte[schwerwiegend] = "ja"
+			    )
+			RETURN
+			    DIVIDE(schwerwiegend, alle)
+			// Anteil schwerwiegender Berichte an allen Berichten, in denen Tirzepatid als Wirkstoff vorkommt
+			// (egal ob als Auslöser verdächtigt oder als Begleitmedikament)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 574868c8-3ecb-476a-876b-8fb3de08ba6a
+
+	measure 'Anteil Medikament an Berichte' =
+			
+			DIVIDE(
+			    DISTINCTCOUNT(medikamente[id]),
+			    DISTINCTCOUNT(berichte[id]))
+			// Anteil der Berichte, in denen ein Medikament vorkommt
+			// (bezogen auf alle Berichte in der aktuellen Auswahl, z. B. alle Semaglutid-Berichte)))
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 7ee76325-7b54-4e21-a1c0-8600af0b1495
+
+	measure 'Anteil Berichte mit Begleitmedikation' =
+			
+			DIVIDE(
+			    CALCULATE(DISTINCTCOUNT(medikamente[id]), medikamente[rolle] = "Begleitmedikation"),
+			    DISTINCTCOUNT(berichte[id])
+			)
+			// Anteil der Berichte, in denen mindestens ein Begleitmedikament angegeben ist
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 73b7d710-84df-4416-bb2f-446f04499163
+
+	measure 'Anteil Medikament an Berichten mit Begleitmedikation' =
+			
+			VAR zaehler =
+			    DISTINCTCOUNT(medikamente[id])
+			VAR nenner =
+			    CALCULATE(
+			        DISTINCTCOUNT(medikamente[id]),
+			        REMOVEFILTERS(medikamente[wirkstoff]),       // Filter des einzelnen Balkens aufheben
+			        REMOVEFILTERS(medikamente[Kategorie]),
+			        medikamente[rolle] = "Begleitmedikation"     // nur Begleitmedikation zählen
+			    )
+			RETURN
+			    DIVIDE(zaehler, nenner)
+			// Anteil der Berichte MIT Begleitmedikation, in denen dieses Medikament als Begleitmedikament genannt wird.
+			// Zähler: Berichte, in denen genau dieses Medikament (Balken im Diagramm) als Begleitmedikation vorkommt.
+			// Nenner: alle Berichte der aktuellen Auswahl (z. B. Semaglutid), die überhaupt ein Begleitmedikament enthalten,
+			//         egal welches. Dafür wird der Filter auf den einzelnen Wirkstoff (Balken) aufgehoben.
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: da2bfdbd-03f5-4b74-8fe4-9eb5f62051da
+
+	measure 'Anteil Anwendung an Berichte' =
+			
+			VAR zaehler =
+			    DISTINCTCOUNT(medikamente[id])
+			VAR nenner =
+			    CALCULATE(
+			        DISTINCTCOUNT(medikamente[id]),
+			        REMOVEFILTERS(medikamente[anwendung])   // Filter des einzelnen Balkens aufheben
+			    )
+			RETURN
+			    DIVIDE(zaehler, nenner)
+			// Anteil der Berichte, in denen der gefilterte Wirkstoff (z. B. Semaglutid, verdächtig) für diese Anwendung genannt wird.
+			// Nenner: alle Berichte mit diesem Wirkstoff, egal mit welcher Anwendung.
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 7c572252-929d-463b-b39c-d37e664ee27b
+
 	column id
 		dataType: string
 		lineageTag: 08b42cb8-9cb9-473a-a677-65adec2c53d3
@@ -86,6 +182,27 @@ table medikamente
 		lineageTag: a20fb3c3-e652-4e87-beae-a34ff995c55f
 		summarizeBy: none
 		sourceColumn: anwendung
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kategorie =
+			
+			VAR w = medikamente[wirkstoff]
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        CONTAINSSTRING(w, "INSULIN") || CONTAINSSTRING(w, "METFORMIN") || w = "EMPAGLIFLOZIN", "Diabetes",
+			        w IN { "ATORVASTATIN", "ROSUVASTATIN" }, "Cholesterin",
+			        w IN { "AMLODIPINE BESYLATE", "LISINOPRIL", "LOSARTAN", "ASPIRIN" }, "Herz-Kreislauf",
+			        w = "OMEPRAZOLE", "Magen",
+			        w IN { "GABAPENTIN", "SERTRALINE HYDROCHLORIDE" }, "Nerven und Psyche",
+			        w = "LEVOTHYROXINE", "Schilddrüse",
+			        "sonstige"
+			    )
+			// Ordnet die häufigsten Begleitmedikamente einem Einsatzgebiet zu.
+			// Alle übrigen Wirkstoffe bekommen "sonstige".
+		lineageTag: 0a52d7ec-9927-47ba-9955-78acb5ac0722
+		summarizeBy: none
 
 		annotation SummarizationSetBy = Automatic
 

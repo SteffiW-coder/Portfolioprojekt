@@ -709,7 +709,7 @@ cultureInfo de-DE
 			          }
 			        },
 			        {
-			          "Semaglutide: alle Meldungen": {
+			          "Semaglutid: alle Meldungen": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -719,7 +719,7 @@ cultureInfo de-DE
 			          }
 			        },
 			        {
-			          "Meldungen Semaglutide": {
+			          "Meldungen Semaglutid": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -752,7 +752,7 @@ cultureInfo de-DE
 			          }
 			        },
 			        {
-			          "Tirzepatide: alle Meldungen": {
+			          "Meldungen Tirzepatid": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -762,7 +762,7 @@ cultureInfo de-DE
 			          }
 			        },
 			        {
-			          "Meldungen Tirzepatide": {
+			          "Tirzepatid: alle Meldungen": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -1213,6 +1213,216 @@ cultureInfo de-DE
 			              "Agent": "PowerBI.VisualColumnRename"
 			            },
 			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.wirkstoff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "Wirkstoff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wirkstoff": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.sammelberichterstattung": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "Sammelberichterstattung"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sammelberichterstattung": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "berichte.anteil_schwerwiegend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "berichte",
+			          "ConceptualProperty": "Anteil schwerwiegend"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil schwerwiegend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Davon schwerwiegend": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nebenwirkungen.anteil_nebenwirkung_an_berichte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nebenwirkungen",
+			          "ConceptualProperty": "Anteil Nebenwirkung an Berichte"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil nebenwirkung an berichte": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_semaglutid_schwerwiegend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil Semaglutid schwerwiegend"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil semaglutid schwerwiegend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Davon schwerwiegend": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_tirzepatid_schwerwiegend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil Tirzepatid schwerwiegend"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil tirzepatid schwerwiegend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Davon schwerwiegend": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_medikament_an_berichte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil Medikament an Berichte"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil medikament an berichte": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_berichte_mit_begleitmedikation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil Berichte mit Begleitmedikation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil berichte mit begleitmedikation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tirzepatid: Berichte mit Begleitmedikation": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Semaglutid: Berichte mit Begleitmedikation": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.kategorie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Kategorie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kategorie": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medikamente.anteil_medikament_an_berichten_mit_begleitmedikation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medikamente",
+			          "ConceptualProperty": "Anteil Medikament an Berichten mit Begleitmedikation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil medikament an berichten mit begleitmedikation": {
+			            "State": "Generated"
 			          }
 			        }
 			      ]
@@ -1968,6 +2178,435 @@ cultureInfo de-DE
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "berichtes_have_medikamentes"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_medikament_an_berichten_mit_begleitmedikation": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_medikament_an_berichten_mit_begleitmedikation": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_medikament_an_berichten_mit_begleitmedikation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_medikament_an_berichten_mit_begleitmedikation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_medikament_an_berichten_mit_begleitmedikation"
+			        }
+			      ]
+			    },
+			    "medikamente_has_kategorie": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.kategorie": {
+			          "Target": {
+			            "Entity": "medikamente.kategorie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.kategorie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_kategories"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_berichte_mit_begleitmedikation": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_berichte_mit_begleitmedikation": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_berichte_mit_begleitmedikation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_berichte_mit_begleitmedikation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_berichte_mit_begleitmedikation"
+			        }
+			      ]
+			    },
+			    "berichte_has_medikamente_anteil_berichte_mit_begleitmedikation": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "medikamente.anteil_berichte_mit_begleitmedikation": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_berichte_mit_begleitmedikation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_berichte_mit_begleitmedikation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_anteil_berichte_mit_begleitmedikation"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_medikament_an_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_medikament_an_berichte": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_medikament_an_berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_medikament_an_berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_medikament_an_berichte"
+			        }
+			      ]
+			    },
+			    "berichte_has_medikamente_anteil_medikament_an_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "medikamente.anteil_medikament_an_berichte": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_medikament_an_berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_medikament_an_berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_anteil_medikament_an_berichte"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_tirzepatid_schwerwiegend": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_tirzepatid_schwerwiegend": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_tirzepatid_schwerwiegend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_tirzepatid_schwerwiegend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_tirzepatid_schwerwiegend"
+			        }
+			      ]
+			    },
+			    "medikamente_has_anteil_semaglutid_schwerwiegend": {
+			      "Binding": {
+			        "ConceptualEntity": "medikamente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medikamente": {
+			          "Target": {
+			            "Entity": "medikamente"
+			          }
+			        },
+			        "medikamente.anteil_semaglutid_schwerwiegend": {
+			          "Target": {
+			            "Entity": "medikamente.anteil_semaglutid_schwerwiegend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medikamente"
+			            },
+			            "Object": {
+			              "Role": "medikamente.anteil_semaglutid_schwerwiegend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medikamentes_have_anteil_semaglutid_schwerwiegend"
+			        }
+			      ]
+			    },
+			    "nebenwirkungen_has_anteil_nebenwirkung_an_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "nebenwirkungen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "nebenwirkungen": {
+			          "Target": {
+			            "Entity": "nebenwirkungen"
+			          }
+			        },
+			        "nebenwirkungen.anteil_nebenwirkung_an_berichte": {
+			          "Target": {
+			            "Entity": "nebenwirkungen.anteil_nebenwirkung_an_berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "nebenwirkungen"
+			            },
+			            "Object": {
+			              "Role": "nebenwirkungen.anteil_nebenwirkung_an_berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nebenwirkungens_have_anteil_nebenwirkung_an_berichte"
+			        }
+			      ]
+			    },
+			    "berichte_has_nebenwirkungen_anteil_nebenwirkung_an_berichte": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "nebenwirkungen.anteil_nebenwirkung_an_berichte": {
+			          "Target": {
+			            "Entity": "nebenwirkungen.anteil_nebenwirkung_an_berichte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "nebenwirkungen.anteil_nebenwirkung_an_berichte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_anteil_nebenwirkung_an_berichte"
+			        }
+			      ]
+			    },
+			    "berichte_has_anteil_schwerwiegend": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.anteil_schwerwiegend": {
+			          "Target": {
+			            "Entity": "berichte.anteil_schwerwiegend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.anteil_schwerwiegend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_anteil_schwerwiegend"
+			        }
+			      ]
+			    },
+			    "berichte_has_sammelberichterstattung": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.sammelberichterstattung": {
+			          "Target": {
+			            "Entity": "berichte.sammelberichterstattung"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.sammelberichterstattung"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_sammelberichterstattungs"
+			        }
+			      ]
+			    },
+			    "berichte_has_wirkstoff": {
+			      "Binding": {
+			        "ConceptualEntity": "berichte"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "berichte": {
+			          "Target": {
+			            "Entity": "berichte"
+			          }
+			        },
+			        "berichte.wirkstoff": {
+			          "Target": {
+			            "Entity": "berichte.wirkstoff"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "berichte"
+			            },
+			            "Object": {
+			              "Role": "berichte.wirkstoff"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "berichtes_have_wirkstoffs"
 			        }
 			      ]
 			    },

@@ -4,10 +4,10 @@
   "position": {
     "x": 712.280701754386,
     "y": 189.47368421052633,
-    "z": 1,
+    "z": 1000,
     "height": 282.45614035087721,
     "width": 336.84210526315792,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "tableEx",
@@ -53,42 +53,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "319e50261a67efb8e21c",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "berichte"
-              }
-            },
-            "Property": "Sammelberichterstattung"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "0a114376642b4f2dca31",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "berichte"
-                  }
-                },
-                "Property": "id"
-              }
-            },
-            "Function": 2
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -1,8 +1,8 @@
 # Nebenwirkungsmeldungen zu Semaglutid und Tirzepatid (2025)
 
-Das Dashboard zeigt, wie viele Nebenwirkungsmeldungen 2025 bei der US-Arzneimittelbehörde FDA zu den Wirkstoffen Semaglutid (Ozempic, Wegovy, Rybelsus) und Tirzepatid (Mounjaro, Zepbound) eingegangen sind.
+Das Dashboard zeigt, wie viele Nebenwirkungsmeldungen von 2013 bis September 2026 bei der US-Arzneimittelbehörde FDA zu den Wirkstoffen Semaglutid (Ozempic, Wegovy, Rybelsus) und Tirzepatid (Mounjaro, Zepbound) eingegangen sind.
 
-![Dashboard-Übersicht](images/dashboard_uebersicht.png)
+![Dashboard-Übersicht](images/dashboard_uebersicht_version2.png)
 
 ## Fragestellung / Ziel
 
@@ -12,7 +12,8 @@ Das Dashboard soll einen Überblick geben:
 
 - Wie viele Meldungen gibt es zu den beiden Wirkstoffen, und wie entwickeln sie sich über das Jahr?
 - Wie oft wird der Wirkstoff als Auslöser verdächtigt und wie oft nur als Begleitmedikament genannt?
-- Welche Nebenwirkungen und Begleitmedikamente werden am häufigsten gemeldet? *(in Arbeit)*
+- Welche Nebenwirkungen und Begleitmedikamente werden am häufigsten gemeldet?
+- Wofür werden die Wirkstoffe angewendet?
 
 **Wichtig:** Meldedaten zeigen nicht, wie häufig eine Nebenwirkung tatsächlich auftritt. Mehr Meldungen bedeuten nicht automatisch ein gefährlicheres Medikament, das Präparat wird vielleicht nur häufiger verordnet. Gezählt werden deshalb immer **Berichte**, nicht Patient:innen.
 
@@ -59,12 +60,30 @@ Anteil Semaglutid verdächtig =
 DIVIDE([Berichte Semaglutid verdächtig], [Berichte Semaglutid alle])
 ```
 
+Anteil Semaglutid schwerwiegend =
+VAR alle =
+    CALCULATE(DISTINCTCOUNT(medikamente[id]), medikamente[wirkstoff] = "SEMAGLUTIDE")
+VAR schwerwiegend =
+    CALCULATE(DISTINCTCOUNT(medikamente[id]), medikamente[wirkstoff] = "SEMAGLUTIDE", berichte[schwerwiegend] = "ja")
+RETURN
+    DIVIDE(schwerwiegend, alle)
+
+
 ## Ergebnisse
 
 1. **Tirzepatid hat deutlich mehr Meldungen:** 2025 gingen 62.324 Meldungen zu Tirzepatid ein, mehr als doppelt so viele wie zu Semaglutid (27.475). 
-2. **Semaglutid wird öfter nur als Begleitmedikament genannt:** Tirzepatid ist in 95,3 % seiner Meldungen als Auslöser verdächtigt, Semaglutid nur in 82,7 %.
-3. **Juli-Ausreißer bei Semaglutid:** Im Juli gingen 12.093 Semaglutid-Meldungen ein statt sonst rund 1.400. Die Auswertung zeigt, dass es sich vermutlich um eine Sammellieferung von Novo Nordisk handelt: 86 % der Juli-Meldungen gingen an drei Tagen ein (15., 16. und 18.07.), davon stammten 99 % von Novo Nordisk und 89 % von US-Verbraucher:innen.
-4. **Einfluss des Suchfelds auf die Datenmenge:** Die Suche über das Feld `activesubstancename` liefert 111.228 Semaglutid-Berichte (alle Jahre), die Suche über das von openFDA nachträglich ergänzte Feld `generic_name` nur 73.001. Für die Analyse wurde daher `activesubstancename` verwendet.
+2. **Juli-Ausreißer bei Semaglutid:** Im Juli 2025 gingen rund 12.000 Semaglutid-Meldungen ein, in den übrigen Monaten jeweils unter 2.000. Rund 10.000 davon kamen gebündelt an drei Tagen (15., 16. und 18.07.), zu 99 % von Novo Nordisk. 85 % dieser Meldungen sind nicht schwerwiegend, bei den übrigen Semaglutid-Meldungen nur 17,5 %. Das stützt die Vermutung, dass Novo Nordisk nicht schwerwiegende Fälle gesammelt nachgereicht hat.
+3. **Unterschiede spiegeln eher die Meldepraxis wider:** Semaglutid wird häufiger nur als Begleitmedikament genannt (82,7 % vs. 95,3 % als Auslöser verdächtigt), und Semaglutid-Meldungen sind häufiger schwerwiegend (56,8 % vs. 20,7 %). Daraus lässt sich nicht auf die Sicherheit der Wirkstoffe schließen.
+4. **Nebenwirkungen:** Bei beiden Wirkstoffen stehen Magen-Darm-Beschwerden weit oben (Übelkeit, Erbrechen, Durchfall, Verstopfung). Semaglutid: Off-Label-Gebrauch auf Platz 2 (12 %). Tirzepatid: Dosierungsfehler dominieren (19 % falsche Dosis verabreicht).
+5. **Begleitmedikamente:** Semaglutid-Berichte nennen öfters Begleitmedikamente als Tirzepatid-Berichte (20,4 % vs. 9,0 %). Diabetes-Mittel werden bei Semaglutid etwa doppelt so häufig gemeldet (z. B. Metformin 36 % vs. 18 %), bei Tirzepatid stehen Schilddrüsenhormon und Antidepressivum weiter oben.
+6. **Anwendungen:** Semaglutid wird am häufigsten bei Typ-2-Diabetes angewendet (31 %), gefolgt von Abnehmen (15 %). Bei Tirzepatid ist Abnehmen die häufigste bekannte Anwendung (26 %), Typ-2-Diabetes nur ca. 8 %. Bei beiden fehlt die Angabe sehr häufig.
+
+## Ausblick
+
+- Weitere Semaglutid-Spitzen prüfen: Sind es ebenfalls Sammellieferungen?
+- Meldungen ins Verhältnis zu den Verordnungszahlen setzen
+- Präparate vergleichen: Ozempic, Wegovy und Rybelsus bzw. Mounjaro und Zepbound
+- Gemeldete Nebenwirkungen mit den bekannten Nebenwirkungen der häufigsten Begleitmedikamente abgleichen
 
 ## Projekt öffnen
 

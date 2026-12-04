@@ -40,11 +40,11 @@ table berichte_pro_tag
 				let
 				    Quelle = Csv.Document(File.Contents("C:\Users\steph\Documents\Stackfuel\Portfolioprojekt\data\processed\berichte_pro_tag_bereinigt.csv"),[Delimiter=",", Columns=3, Encoding=1252, QuoteStyle=QuoteStyle.None]),
 				    #"Höher gestufte Header" = Table.PromoteHeaders(Quelle, [PromoteAllScalars=true]),
-				    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"anzahl_berichte", Int64.Type}, {"wirkstoff", type text}, {"datum", type date}})
+				    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"anzahl_berichte", Int64.Type}, {"wirkstoff", type text}, {"datum", type date}}),
+				    #"Ersetzter Wert" = Table.ReplaceValue(#"Geänderter Typ","semaglutide","Semaglutid",Replacer.ReplaceText,{"wirkstoff"}),
+				    #"Ersetzter Wert1" = Table.ReplaceValue(#"Ersetzter Wert","tirzepatide","Tirzepatid",Replacer.ReplaceText,{"wirkstoff"})
 				in
-				    #"Geänderter Typ"
-
-	changedProperty = Name
+				    #"Ersetzter Wert1"
 
 	annotation PBI_NavigationStepName = Navigation
 

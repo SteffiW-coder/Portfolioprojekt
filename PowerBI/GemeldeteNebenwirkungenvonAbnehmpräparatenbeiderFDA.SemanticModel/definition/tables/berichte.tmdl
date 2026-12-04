@@ -1,6 +1,16 @@
 table berichte
 	lineageTag: 0fddf4a6-cf03-49c9-b84b-84faed3359ce
 
+	measure 'Anteil schwerwiegend' =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(berichte), berichte[schwerwiegend] = "ja"),
+			    COUNTROWS(berichte)
+			)
+			// Anteil der Berichte, die als schwerwiegend eingestuft sind// (bezogen auf alle Berichte in der aktuellen Auswahl, z. B. gefiltert nach Wirkstoff oder Slicer)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 71111d7e-167b-42bf-9618-7b4ab7b4e05a
+
 	column id
 		dataType: string
 		lineageTag: 5f660f38-abc1-4e8b-bbbe-ae0a4b3d5a25
@@ -99,7 +109,7 @@ table berichte
 			RETURN
 			    SWITCH(
 			        TRUE(),
-			        sema && tirz, "beide",
+			        sema && tirz, "Semaglutid & Tirzepatid",
 			        sema, "Semaglutid",
 			        tirz, "Tirzepatid",
 			        "sonstiges"
@@ -109,12 +119,14 @@ table berichte
 
 		annotation SummarizationSetBy = Automatic
 
-	column Sammelberichterstattung = ```
+	column Sammelberichterstattung =
 			
+			IF(
 			    berichte[datum] IN { DATE(2025,7,15), DATE(2025,7,16), DATE(2025,7,18) }
-			    && CONTAINSSTRING(berichte[firmennummer], "NOVOPROD")
-			```
-		formatString: """TRUE"";""TRUE"";""FALSE"""
+			    && CONTAINSSTRING(berichte[firmennummer], "NOVOPROD"),
+			    "Novo-Sammellieferung",
+			    "übrige Meldungen"
+			)
 		lineageTag: 5af4d2b1-e580-4fbd-926a-69d8985772b2
 		summarizeBy: none
 
